@@ -1,0 +1,1136 @@
+{
+  "villa-garbi": {
+    "ostern": {
+      "source": "https://www.ruf.de/jugendreise/spanien/lloret-de-mar/hotel-villa-garbi-ostern",
+      "party": "1",
+      "transport": "Bus",
+      "extras": "Ohne Zusatzpaket",
+      "asOf": "2026-11-29",
+      "dates": [
+        {
+          "start": "2027-03-20",
+          "end": "2027-03-28",
+          "days": 9,
+          "room": "Dreibettzimmer",
+          "price": 729,
+          "url": "https://www.ruf.de/jugendreise/spanien/lloret-de-mar/hotel-villa-garbi-ostern?categoryBackUrl=https%3A%2F%2Fwww.ruf.de%2Fjugendreise#Anreise=1&AnreiseDatum=20/03/2027&Unterkunft=7ECO111:GR:T:T:A&AnzahlPersonen=1&Uebernachtungen=6&Package="
+        }
+      ]
+    },
+    "abireise": {
+      "source": "https://www.ruf.de/abireise/spanien/lloret-de-mar/partyclub-villa-garbi",
+      "party": "Gruppen ab 10",
+      "transport": "Bus",
+      "extras": "Ohne Zusatzpaket",
+      "asOf": "2026-11-29",
+      "dates": [
+        {
+          "start": "2027-05-06",
+          "end": "2027-05-11",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-05-09",
+          "end": "2027-05-14",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-05-12",
+          "end": "2027-05-17",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-05-15",
+          "end": "2027-05-20",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-05-18",
+          "end": "2027-05-23",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-05-21",
+          "end": "2027-05-26",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-05-24",
+          "end": "2027-05-29",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-05-27",
+          "end": "2027-06-01",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-05-30",
+          "end": "2027-06-04",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-06-02",
+          "end": "2027-06-07",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-06-05",
+          "end": "2027-06-10",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-06-08",
+          "end": "2027-06-13",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-06-11",
+          "end": "2027-06-16",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-06-14",
+          "end": "2027-06-19",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-06-17",
+          "end": "2027-06-22",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-06-20",
+          "end": "2027-06-25",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-06-23",
+          "end": "2027-06-28",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 439
+        },
+        {
+          "start": "2027-06-26",
+          "end": "2027-07-01",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 429
+        },
+        {
+          "start": "2027-06-29",
+          "end": "2027-07-04",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 429
+        },
+        {
+          "start": "2027-07-02",
+          "end": "2027-07-07",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-07-05",
+          "end": "2027-07-10",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-07-08",
+          "end": "2027-07-13",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-07-11",
+          "end": "2027-07-16",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 669
+        },
+        {
+          "start": "2027-07-14",
+          "end": "2027-07-19",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 669
+        }
+      ]
+    },
+    "sommer": {
+      "source": "https://www.ruf.de/jugendreise/spanien/lloret-de-mar/partyclub-villa-garbi",
+      "party": "1",
+      "transport": "Bus",
+      "extras": "Ohne Zusatzpaket",
+      "asOf": "2026-11-29",
+      "dates": [
+        {
+          "start": "2027-05-06",
+          "end": "2027-05-11",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-05-09",
+          "end": "2027-05-14",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-05-12",
+          "end": "2027-05-17",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-05-15",
+          "end": "2027-05-20",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-05-18",
+          "end": "2027-05-23",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-05-21",
+          "end": "2027-05-26",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-05-24",
+          "end": "2027-05-29",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-05-27",
+          "end": "2027-06-01",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-05-30",
+          "end": "2027-06-04",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-06-02",
+          "end": "2027-06-07",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-06-05",
+          "end": "2027-06-10",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-06-08",
+          "end": "2027-06-13",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-06-11",
+          "end": "2027-06-16",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-06-14",
+          "end": "2027-06-19",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-06-17",
+          "end": "2027-06-22",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-06-20",
+          "end": "2027-06-25",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-06-23",
+          "end": "2027-06-28",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 489
+        },
+        {
+          "start": "2027-06-26",
+          "end": "2027-07-01",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 479,
+          "url": "https://www.ruf.de/jugendreise/spanien/lloret-de-mar/partyclub-villa-garbi?categoryBackUrl=https%3A%2F%2Fwww.ruf.de%2Fjugendreise#Anreise=1&AnreiseDatum=26/06/2027&Unterkunft=7ELL128:GR:T:T:A&AnzahlPersonen=1&Uebernachtungen=3&Package="
+        },
+        {
+          "start": "2027-06-29",
+          "end": "2027-07-04",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 479
+        },
+        {
+          "start": "2027-07-02",
+          "end": "2027-07-07",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 549
+        },
+        {
+          "start": "2027-07-05",
+          "end": "2027-07-10",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 549
+        },
+        {
+          "start": "2027-07-08",
+          "end": "2027-07-13",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 629
+        },
+        {
+          "start": "2027-07-11",
+          "end": "2027-07-16",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 739
+        },
+        {
+          "start": "2027-07-14",
+          "end": "2027-07-19",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 739
+        },
+        {
+          "start": "2027-07-17",
+          "end": "2027-07-22",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 739
+        },
+        {
+          "start": "2027-07-20",
+          "end": "2027-07-25",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 739
+        },
+        {
+          "start": "2027-07-23",
+          "end": "2027-07-28",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 739
+        },
+        {
+          "start": "2027-07-26",
+          "end": "2027-07-31",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 689
+        },
+        {
+          "start": "2027-07-29",
+          "end": "2027-08-03",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 689
+        },
+        {
+          "start": "2027-08-01",
+          "end": "2027-08-06",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 739
+        },
+        {
+          "start": "2027-08-04",
+          "end": "2027-08-09",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 739
+        },
+        {
+          "start": "2027-08-07",
+          "end": "2027-08-12",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 709
+        },
+        {
+          "start": "2027-08-10",
+          "end": "2027-08-15",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 709
+        },
+        {
+          "start": "2027-08-13",
+          "end": "2027-08-18",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 689
+        },
+        {
+          "start": "2027-08-16",
+          "end": "2027-08-21",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 689
+        },
+        {
+          "start": "2027-08-19",
+          "end": "2027-08-24",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 689
+        },
+        {
+          "start": "2027-08-22",
+          "end": "2027-08-27",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 689
+        },
+        {
+          "start": "2027-08-25",
+          "end": "2027-08-30",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 609
+        },
+        {
+          "start": "2027-08-28",
+          "end": "2027-09-02",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 609
+        },
+        {
+          "start": "2027-08-31",
+          "end": "2027-09-05",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 539
+        },
+        {
+          "start": "2027-09-03",
+          "end": "2027-09-08",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 539
+        },
+        {
+          "start": "2027-09-06",
+          "end": "2027-09-11",
+          "days": 6,
+          "room": "Zweibettzimmer",
+          "price": 539
+        }
+      ]
+    }
+  },
+  "garbi-park": {
+    "abireise": {
+      "source": "https://www.ruf.de/abireise/spanien/lloret-de-mar/partyclub-garbi-park",
+      "party": "Gruppen ab 10",
+      "transport": "Bus",
+      "extras": "Ohne Zusatzpaket",
+      "asOf": "2026-11-29",
+      "dates": [
+        {
+          "start": "2027-05-06",
+          "end": "2027-05-11",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-05-09",
+          "end": "2027-05-14",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-05-12",
+          "end": "2027-05-17",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-05-15",
+          "end": "2027-05-20",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-05-18",
+          "end": "2027-05-23",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-05-21",
+          "end": "2027-05-26",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-05-24",
+          "end": "2027-05-29",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-05-27",
+          "end": "2027-06-01",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-05-30",
+          "end": "2027-06-04",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-06-02",
+          "end": "2027-06-07",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-06-05",
+          "end": "2027-06-10",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-06-08",
+          "end": "2027-06-13",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-06-11",
+          "end": "2027-06-16",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-06-14",
+          "end": "2027-06-19",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-06-17",
+          "end": "2027-06-22",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-06-20",
+          "end": "2027-06-25",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-06-23",
+          "end": "2027-06-28",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 499
+        },
+        {
+          "start": "2027-06-26",
+          "end": "2027-07-01",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 519
+        },
+        {
+          "start": "2027-06-29",
+          "end": "2027-07-04",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 519
+        },
+        {
+          "start": "2027-07-02",
+          "end": "2027-07-07",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 579
+        },
+        {
+          "start": "2027-07-05",
+          "end": "2027-07-10",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 579
+        },
+        {
+          "start": "2027-07-08",
+          "end": "2027-07-13",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 649
+        },
+        {
+          "start": "2027-07-11",
+          "end": "2027-07-16",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 699
+        },
+        {
+          "start": "2027-07-14",
+          "end": "2027-07-19",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 699
+        }
+      ]
+    },
+    "sommer": {
+      "source": "https://www.ruf.de/jugendreise/spanien/lloret-de-mar/partyclub-garbi-park",
+      "party": "1",
+      "transport": "Bus",
+      "extras": "Ohne Zusatzpaket",
+      "asOf": "2026-11-29",
+      "dates": [
+        {
+          "start": "2027-05-06",
+          "end": "2027-05-11",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-05-09",
+          "end": "2027-05-14",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-05-12",
+          "end": "2027-05-17",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-05-15",
+          "end": "2027-05-20",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-05-18",
+          "end": "2027-05-23",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-05-21",
+          "end": "2027-05-26",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-05-24",
+          "end": "2027-05-29",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-05-27",
+          "end": "2027-06-01",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-05-30",
+          "end": "2027-06-04",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-06-02",
+          "end": "2027-06-07",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-06-05",
+          "end": "2027-06-10",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-06-08",
+          "end": "2027-06-13",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-06-11",
+          "end": "2027-06-16",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-06-14",
+          "end": "2027-06-19",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-06-17",
+          "end": "2027-06-22",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-06-20",
+          "end": "2027-06-25",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-06-23",
+          "end": "2027-06-28",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 559
+        },
+        {
+          "start": "2027-06-26",
+          "end": "2027-07-01",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 579
+        },
+        {
+          "start": "2027-06-29",
+          "end": "2027-07-04",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 579
+        },
+        {
+          "start": "2027-07-02",
+          "end": "2027-07-07",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 649
+        },
+        {
+          "start": "2027-07-05",
+          "end": "2027-07-10",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 649
+        },
+        {
+          "start": "2027-07-08",
+          "end": "2027-07-13",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 729
+        },
+        {
+          "start": "2027-07-11",
+          "end": "2027-07-16",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 779
+        },
+        {
+          "start": "2027-07-14",
+          "end": "2027-07-19",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 779
+        },
+        {
+          "start": "2027-07-17",
+          "end": "2027-07-22",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 779
+        },
+        {
+          "start": "2027-07-20",
+          "end": "2027-07-25",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 779
+        },
+        {
+          "start": "2027-07-23",
+          "end": "2027-07-28",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 779
+        },
+        {
+          "start": "2027-07-26",
+          "end": "2027-07-31",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 729
+        },
+        {
+          "start": "2027-07-29",
+          "end": "2027-08-03",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 729
+        },
+        {
+          "start": "2027-08-01",
+          "end": "2027-08-06",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 779
+        },
+        {
+          "start": "2027-08-04",
+          "end": "2027-08-09",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 779
+        },
+        {
+          "start": "2027-08-07",
+          "end": "2027-08-12",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 749
+        },
+        {
+          "start": "2027-08-10",
+          "end": "2027-08-15",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 749
+        },
+        {
+          "start": "2027-08-13",
+          "end": "2027-08-18",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 729
+        },
+        {
+          "start": "2027-08-16",
+          "end": "2027-08-21",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 729
+        },
+        {
+          "start": "2027-08-19",
+          "end": "2027-08-24",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 729
+        },
+        {
+          "start": "2027-08-22",
+          "end": "2027-08-27",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 729
+        },
+        {
+          "start": "2027-08-25",
+          "end": "2027-08-30",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 649
+        },
+        {
+          "start": "2027-08-28",
+          "end": "2027-09-02",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 649
+        },
+        {
+          "start": "2027-08-31",
+          "end": "2027-09-05",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 579
+        },
+        {
+          "start": "2027-09-03",
+          "end": "2027-09-08",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 579
+        },
+        {
+          "start": "2027-09-06",
+          "end": "2027-09-11",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 579
+        }
+      ]
+    }
+  },
+  "caribe": {
+    "sommer": {
+      "source": "https://www.ruf.de/jugendreise/spanien/lloret-de-mar/partyclub-caribe",
+      "party": "1",
+      "transport": "Bus",
+      "extras": "Ohne Zusatzpaket",
+      "asOf": "2026-11-29",
+      "dates": [
+        {
+          "start": "2027-06-29",
+          "end": "2027-07-04",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 444,
+          "url": "https://www.ruf.de/jugendreise/spanien/lloret-de-mar/partyclub-caribe?categoryBackUrl=https%3A%2F%2Fwww.ruf.de%2Fjugendreise#Anreise=1&AnreiseDatum=29/06/2027&Unterkunft=7EZB111:LC:T:T:A&AnzahlPersonen=1&Uebernachtungen=3&Package="
+        },
+        {
+          "start": "2027-07-02",
+          "end": "2027-07-07",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 444
+        },
+        {
+          "start": "2027-07-05",
+          "end": "2027-07-10",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 444
+        },
+        {
+          "start": "2027-07-08",
+          "end": "2027-07-13",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 444
+        },
+        {
+          "start": "2027-07-11",
+          "end": "2027-07-16",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 444
+        },
+        {
+          "start": "2027-07-14",
+          "end": "2027-07-19",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 444
+        },
+        {
+          "start": "2027-07-17",
+          "end": "2027-07-22",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 555
+        },
+        {
+          "start": "2027-07-20",
+          "end": "2027-07-25",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 555
+        },
+        {
+          "start": "2027-07-23",
+          "end": "2027-07-28",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 555
+        },
+        {
+          "start": "2027-07-26",
+          "end": "2027-07-31",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 555
+        },
+        {
+          "start": "2027-07-29",
+          "end": "2027-08-03",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 555
+        },
+        {
+          "start": "2027-08-01",
+          "end": "2027-08-06",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 555
+        },
+        {
+          "start": "2027-08-04",
+          "end": "2027-08-09",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 555
+        },
+        {
+          "start": "2027-08-07",
+          "end": "2027-08-12",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 555
+        },
+        {
+          "start": "2027-08-10",
+          "end": "2027-08-15",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 555
+        },
+        {
+          "start": "2027-08-13",
+          "end": "2027-08-18",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 444
+        },
+        {
+          "start": "2027-08-16",
+          "end": "2027-08-21",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 444
+        },
+        {
+          "start": "2027-08-19",
+          "end": "2027-08-24",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 444
+        },
+        {
+          "start": "2027-08-22",
+          "end": "2027-08-27",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 444
+        },
+        {
+          "start": "2027-08-25",
+          "end": "2027-08-30",
+          "days": 6,
+          "room": "Dreibettzimmer",
+          "price": 444
+        }
+      ]
+    }
+  }
+}

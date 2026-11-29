@@ -61,6 +61,7 @@ footer{padding-block:24px;font-size:.88rem}footer .wrap{display:flex;justify-con
 .guide .eyebrow{color:var(--blue)}
 .faq{background:#f0ebde}.faq details{border-bottom:1px solid #171b2645;padding:12px 0;max-width:75ch}.faq summary{font-weight:800;cursor:pointer}.faq details p{margin:8px 0 0}
 @media(max-width:760px){.destination .poster{aspect-ratio:2.65;max-height:220px}.destination{padding-block:18px 22px}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.trips{grid-template-columns:1fr}}
+.trip[hidden]{display:none}.trip h3 a{text-decoration:none}.trip h3 a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -87,27 +88,13 @@ footer{padding-block:24px;font-size:.88rem}footer .wrap{display:flex;justify-con
   <p class="eyebrow">Reisevergleich · 2027</p><h2>Welche Reise passt zu dir?</h2>
   <form class="filters" id="filters" hidden>
     <label>Dein Alter <input name="age" type="number" min="1" max="99" step="1" placeholder="z. B. 17"></label>
-    <label>Reisezeitraum <select name="season"><option value="">Alle Zeiträume</option><option value="ostern">Ostern 2027</option><option value="sommer">Sommer 2027</option></select></label>
+    <label>Reisezeit <select name="season"><option value="">Alle Zeiträume</option><option value="ostern">Ostern 2027</option><option value="sommer">Sommer 2027</option><option value="abi">Abireise 2027</option></select></label>
     <label>Anreise <select name="mode"><option value="">Alle Anreisearten</option><option>Bus</option><option>Flug</option></select></label>
     <label>Max. Einstiegspreis <select name="budget"><option value="">Alle Preise</option><option value="500">Bis 500 €</option><option value="700">Bis 700 €</option><option value="800">Bis 800 €</option></select></label>
   </form>
   <div class="filter-status" id="filter-status" hidden><p id="result" role="status"></p><button class="reset" type="reset" form="filters">Filter zurücksetzen</button></div>
-  <div class="trips"><article class="trip" data-min="16" data-max="" data-season="sommer" data-mode="Anreise beim Anbieter wählen" data-price="399">
-  <div class="trip-top"><p class="eyebrow">ruf Jugendreisen</p><span class="tag">Sommer 2027</span></div>
-  <h3>Hotel Caribe</h3>
-  <p class="facts">Ab 16 / ab 18 je nach Variante · Ab 6 Tagen laut Übersicht</p>
-  <p class="facts">Anreise beim Anbieter wählen</p>
-  <p>Reiseleitung und All-inclusive. Hotel mit Pool und Dachterrasse in der Altstadt.</p>
-  <div class="trip-bottom"><div><strong>ab 399 €</strong><small>pro Person laut Anbieter</small></div><a class="button" href="https://www.ruf.de/jugendreise/spanien/lloret-de-mar/partyclub-caribe" aria-label="Hotel Caribe bei ruf Jugendreisen ansehen">Zum Veranstalter ↗</a></div>
-</article>
-<article class="trip" data-min="16" data-max="" data-season="sommer" data-mode="Anreise beim Anbieter wählen" data-price="559">
-  <div class="trip-top"><p class="eyebrow">ruf Jugendreisen</p><span class="tag">Sommer 2027</span></div>
-  <h3>Hotel Garbi Park</h3>
-  <p class="facts">Ab 16 / ab 18 je nach Variante · Ab 6 Tagen laut Übersicht</p>
-  <p class="facts">Anreise beim Anbieter wählen</p>
-  <p>Reiseleitung und All-inclusive. Hotel mit Pool an der Ausgehmeile.</p>
-  <div class="trip-bottom"><div><strong>ab 559 €</strong><small>pro Person laut Anbieter</small></div><a class="button" href="https://www.ruf.de/jugendreise/spanien/lloret-de-mar/partyclub-garbi-park" aria-label="Hotel Garbi Park bei ruf Jugendreisen ansehen">Zum Veranstalter ↗</a></div>
-</article>
+  <div class="trips"><!-- ruf-hotels -->
+
 <article class="trip" data-min="16" data-max="23" data-season="sommer" data-mode="Bus" data-price="699">
   <div class="trip-top"><p class="eyebrow">Jugendtours</p><span class="tag">Sommer 2027</span></div>
   <h3>Don Juan Resort · Bus</h3>
@@ -116,14 +103,7 @@ footer{padding-block:24px;font-size:.88rem}footer .wrap{display:flex;justify-con
   <p>Betreuerteam vor Ort. Der gelistete Einstiegspreis gilt für den Termin 8.–16. Juli 2027.</p>
   <div class="trip-bottom"><div><strong>ab 699 €</strong><small>pro Person laut Anbieter</small></div><a class="button" href="https://www.jugendtours.de/jugendreisen/sommer/jugendreisen-spanien-lloret-de-mar-hotel4-sterne-don-juan-resort.html" aria-label="Don Juan Resort · Bus bei Jugendtours ansehen">Zum Veranstalter ↗</a></div>
 </article>
-<article class="trip" data-min="16" data-max="" data-season="ostern" data-mode="Anreise beim Anbieter wählen" data-price="729">
-  <div class="trip-top"><p class="eyebrow">ruf Jugendreisen</p><span class="tag">Ostern 2027</span></div>
-  <h3>Villa Garbi · Ostern</h3>
-  <p class="facts">Ab 16 / ab 18 je nach Variante · 9 Tage</p>
-  <p class="facts">Anreise beim Anbieter wählen</p>
-  <p>Ferienreise über Ostern. Leistungen und Abfahrtsort stehen beim gewählten Termin.</p>
-  <div class="trip-bottom"><div><strong>ab 729 €</strong><small>pro Person laut Anbieter</small></div><a class="button" href="https://www.ruf.de/jugendreise/spanien/lloret-de-mar" aria-label="Villa Garbi · Ostern bei ruf Jugendreisen ansehen">Zum Veranstalter ↗</a></div>
-</article>
+
 <article class="trip" data-min="16" data-max="23" data-season="sommer" data-mode="Flug" data-price="789">
   <div class="trip-top"><p class="eyebrow">Jugendtours</p><span class="tag">Sommer 2027</span></div>
   <h3>Don Juan Resort · Flug</h3>
@@ -132,7 +112,7 @@ footer{padding-block:24px;font-size:.88rem}footer .wrap{display:flex;justify-con
   <p>Flugreise zum Don Juan Resort. Wähle den verfügbaren Abflughafen beim Veranstalter.</p>
   <div class="trip-bottom"><div><strong>ab 789 €</strong><small>pro Person laut Anbieter</small></div><a class="button" href="https://www.jugendtours.de/jugendreisen/sommer/flugreisen-spanien-lloret-de-mar-hotel4-sterne-don-juan-resort.html" aria-label="Don Juan Resort · Flug bei Jugendtours ansehen">Zum Veranstalter ↗</a></div>
 </article></div>
-  <p class="source">Beim Veranstalter gelistet · Preise und Angebotsdaten geprüft am <time datetime="2026-11-09">9. November 2026</time>. Abfahrtsorte, mögliche Zuschläge, Altersgrenzen der konkreten Variante und freie Plätze bitte für euren Termin direkt beim Veranstalter prüfen.</p>
+  <p class="source">Preisstand pro Person: ruf Jugendreisen vom <time datetime="2026-11-29">29. November 2026</time>, Jugendtours vom <time datetime="2026-11-09">9. November 2026</time>. Abfahrtsorte, mögliche Zuschläge, Altersgrenzen der konkreten Variante und freie Plätze bitte für euren Termin direkt beim Veranstalter prüfen.</p>
 </section>
 <section class="decision"><div class="wrap section">
   <p class="eyebrow">Vor der Buchung</p><h2>Darauf kommt’s an.</h2>
