@@ -140,11 +140,12 @@ function hotelPage(slug, hotel) {
 <body><a class="skip" href="#main">Zum Inhalt</a>
 <header class="mast"><div class="wrap"><a class="brand" href="/">jung<span>&amp;</span>weg.</a><nav aria-label="Hauptnavigation"><a href="${base}#angebote">Reisen vergleichen</a><a href="#termine">Termine</a></nav></div></header>
 <main id="main"><div class="wrap"><nav class="crumb" aria-label="Brotkrumennavigation"><a href="/">Start</a><span>/</span><a href="${base}">Lloret de Mar</a><span>/</span><span aria-current="page">${hotel.name}</span></nav>
-<div class="hero"><div class="hero-copy"><p class="kicker"><span class="dot"></span>Lloret de Mar · Costa Brava</p>
-<h1 aria-label="${hotel.name}"><span>${hotel.lines[0]}</span><em>${hotel.lines[1]}.</em></h1><p class="intro">${hotel.intro}</p>
-<div class="hero-action"><a class="primary" href="#termine">Termine ansehen <span aria-hidden="true">↓</span></a><span class="from">Sommerreise ab <b>${euro(price)}</b> p. P.</span></div></div>
-<div class="hero-visual">${gallery(hotel)}<div class="picture-note"><span>Lloret de Mar, Spanien</span><a href="${hotel.hotelPhotos}">${hotel.galleryLabel} ↗</a></div></div>
-</div>${facts(hotel)}</div>
+<section class="deal-head"><div><p class="rubric">Spanien · Costa Brava · Lloret de Mar</p><h1>${hotel.name}</h1><p class="deal-meta">ruf Jugendreisen &nbsp;·&nbsp; Ab 16 Jahren &nbsp;·&nbsp; ${cheap.days} Reisetage im Sommer</p></div>
+<div class="deal-price"><small>Sommerreise pro Person</small><strong>ab ${euro(price)}</strong><a class="primary" href="#termine">Preise &amp; Termine anzeigen</a></div></section>
+<div class="inclusions"><span>✓ Busanreise</span><span>✓ All-inclusive</span><span>✓ Reiseleitung vor Ort</span></div>
+<div class="album">${gallery(hotel)}<div class="contact-sheet">${hotel.gallery.slice(1).map(key=>`<figure><img src="${esc(photoSources.get(key))}" alt="${photos[key].alt}"><figcaption>${photos[key].title}</figcaption></figure>`).join('')}</div></div>
+<div class="picture-note"><span>Impressionen aus Lloret de Mar</span><a href="${hotel.hotelPhotos}">${hotel.galleryLabel} ↗</a></div>
+<p class="standfirst">${hotel.intro}</p>${facts(hotel)}</div>
 <div class="section-nav"><nav class="wrap" aria-label="Auf dieser Seite"><a href="#hotel">Hotel &amp; Zimmer</a><a href="#programm">Programm</a><a href="#termine">Termine &amp; Preise</a><a href="#betreuung">Betreuung</a></nav></div>
 <div class="wrap story-grid"><div class="story"><section id="hotel"><p class="rubric">Das Hotel</p><h2>${hotel.headline}</h2><p class="lead">${hotel.description}</p>
 <div class="notes"><div><h3>Dein Zimmer</h3><p>${hotel.roomText}</p></div><div><h3>Essen &amp; Trinken</h3><p>${hotel.food}</p></div></div></section>
